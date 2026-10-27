@@ -31,7 +31,8 @@
     "suggest": {
         "vankosoft/application": "This a Required Core Library.",
         "cboden/ratchet": "If you want to create WebSocket Server.",
-        "react/zmq": "If you have 'zmq' PHP extension Loaded you can install this to create WebSocket Clients."
+        "react/zmq": "If you have 'zmq' PHP extension Loaded you can install this to create WebSocket Clients.",
+        "web-token/jwt-library": "If You Need to Generate Mercure Tokens from Symfony Mercure."
     },
     "conflict": {
         "doctrine/doctrine-bundle": "<1.3",
