@@ -1,3 +1,10 @@
+4.1.2	|	Release date: **05.12.2026**
+============================================
+* New Features:
+  - Add Some Suggestion into composer.json
+  - Move Symfony Messenger Dependency Into Core Bundle.
+
+
 4.1.1	|	Release date: **15.09.2026**
 ============================================
 * Bug-Fixes:
