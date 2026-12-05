@@ -25,8 +25,7 @@
         "lexik/jwt-authentication-bundle": "^3.2",
         "gesdinet/jwt-refresh-token-bundle": "^2.2",
         "nelmio/cors-bundle": "^2.6",
-        "symfony/mercure-bundle": "^0.5",
-        "symfony/messenger": "^7.4"
+        "symfony/mercure-bundle": "^0.5"
     },
     "suggest": {
         "vankosoft/application": "This a Required Core Library.",
